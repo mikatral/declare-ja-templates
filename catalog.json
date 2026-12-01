@@ -50,8 +50,8 @@
       "name": "10002 - RIBEIRÃO PRETO",
       "description": "Modelo de declaração compartilhado pela organização 10002 - RIBEIRÃO PRETO.",
       "author": "Matheus",
-      "version": "1.3",
-      "updated_at": "16/11/2026",
+      "version": "1.4",
+      "updated_at": "01/12/2026",
       "file_path": "templates/ribeir_o_preto_v2.docx",
       "sha256": "49292c4b296d3607d359b423d420cebe7031248c0e4f74d2bfd42e1b1289780f",
       "tags": [
@@ -82,18 +82,64 @@
             "telemedicina": false,
             "nr1": false
           },
-          "fixed_items": [
-            "CESSÃO DE EQUIPAMENTO HOSPITALARES",
-            "PAGAMENTO DE CONTA DE CELULAR EM CASO DE DESEMPREGO"
-          ],
+          "fixed_items": [],
           "labels": {
             "seguro_vida": "SEGURO DE VIDA em Grupo",
             "odonto": "PLANO ODONTOLÓGICO",
             "telemedicina": "TELEMEDICINA",
             "nr1": "FORMULÁRIOS PRELIMINARES NR-1"
           }
+        },
+        "closing_layout": {
+          "date_position": "ABOVE_SIGNATURE",
+          "date_spacing": "NORMAL",
+          "date_alignment": "LEFT"
         }
-      }
+      },
+      "history": [
+        {
+          "version": "1.3",
+          "author": "Matheus",
+          "updated_at": "16/11/2026",
+          "file_path": "templates/history/ribeir-o-preto-v2/1-3-49292c4b.docx",
+          "sha256": "49292c4b296d3607d359b423d420cebe7031248c0e4f74d2bfd42e1b1289780f",
+          "config": {
+            "anchor_texts": [
+              "A Cesta de Beneficios esta com estes funcionarios ATIVOS:"
+            ],
+            "cidade_padrao": "Sao Paulo",
+            "signature_width_inches": 1.92,
+            "signature_align": "LEFT",
+            "signature_vertical": "BOTTOM",
+            "signature_offset_x_inches": -1,
+            "signature_offset_y_inches": 0,
+            "benefits": {
+              "supports": {
+                "seguro_vida": true,
+                "odonto": true,
+                "telemedicina": true,
+                "nr1": true
+              },
+              "defaults_manual": {
+                "seguro_vida": true,
+                "odonto": false,
+                "telemedicina": false,
+                "nr1": false
+              },
+              "fixed_items": [
+                "CESSÃO DE EQUIPAMENTO HOSPITALARES",
+                "PAGAMENTO DE CONTA DE CELULAR EM CASO DE DESEMPREGO"
+              ],
+              "labels": {
+                "seguro_vida": "SEGURO DE VIDA em Grupo",
+                "odonto": "PLANO ODONTOLÓGICO",
+                "telemedicina": "TELEMEDICINA",
+                "nr1": "FORMULÁRIOS PRELIMINARES NR-1"
+              }
+            }
+          }
+        }
+      ]
     },
     {
       "id": "10002-rp-somente-odonto",
